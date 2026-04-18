@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ShopEasy Electronics Section</title>
+        <link rel="stylesheet" href="./Electronic.css" />
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    </head>
+    <body>
+        <div class="container">
+            <div id="menu">
+                <a href="./main.html" target="_self" class="logo">Shop<span class="blue">Easy</span></a>
+                <div id="search_bar">
+                    <input type="text" placeholder="search Products.." name="searchbar" />
+                    <button>🔍</button>
+                </div>
+                <div class="language">
+                    <form class="lag">
+                        <select name="lang" >
+                            <option value="">select a language</option>
+                            <option value="en">English</option>
+                            <option value="hindi">Hindi</option>
+                            <option value="telugu">Telugu</option>
+                        </select>
+                    </form>
+                </div>
+                <div><a href="./main.html" target="_self" class="home_box">Home</a></div>
+                <div><a href="#products_section" target="_self" class="home_box">Products</a></div>
+                <div><a href="./about.html" target="_self" class="home_box">About</a></div>
+                <div><a href="./cart.html" target="_self" class="home_box">🛒Cart</a></div>
+                <div><a href="./login.html" target="_self" class="home_box">Sign In</a></div>
+            </div>
+
+            <div class="shopping-container">
+                <div class="title_line" id="products_section">
+                    <hr>
+                    <h2>Featured Products</h2>
+                    <hr>
+                </div>
+
+                 <div class="division">
+                    <div class="card">
+                        <img src="./pictures/earbuds.png" alt="earbuds" />
+                        <h2>OnePlus Nord Buds 3r</h2>
+                        <p>₹ 1,599</p>
+                        <button onclick="addToCart(this)">Add to cart</button>
+                    </div>
+                    <div class="card">
+                    <img src="./pictures/MOUSE.png" alt="mouse" />
+                    <h2>Portronics Wireless Mouse</h2>
+                    <p>₹ 279</p>
+                    <button onclick="addToCart(this)">Add to cart</button>
+                </div>
+                <div class="card">
+                    <img src="./pictures/ketil.png" alt="ketil" />
+                    <h2>Pigeon Electric Kettle</h2>
+                    <p>₹ 549</p>
+                    <button onclick="addToCart(this)">Add to cart</button>
+                </div>
+                    
+                 
+                 <div class="card">
+                    <img src="./pictures/smart watch.png" alt="smart Watch" />
+                    <h2>Noise Smart Watch</h2>
+                    <p>₹ 1,299</p>
+                    <button onclick="addToCart(this)">Add to cart</button>
+                </div>
+                </div>
+
+
+            </div>
+            
+        </div>
+    </body>
+</html>

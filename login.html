@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+        <title>Sign In Page</title>
+        <link rel="stylesheet" href="./login.css" />
+    </head>
+    <body>
+        <div class="container">
+            <div id="menu">
+                <a href="./main.html" target="_self" class="logo">Shop<span class="blue">Easy</span></a>
+
+                <div style="width:420px;"></div>
+                <div style="width:210px;"></div>
+                <div><a href="./main.html" target="_self" class="home_box">Home</a></div>
+                <div><a href="#products_section" target="_self" class="home_box">Products</a></div>
+                <div><a href="./about.html" target="_self" class="home_box">About</a></div>
+                <div><a href="./cart.html" target="_self" class="home_box">🛒Cart</a></div>
+                <div><a href="./login.html" target="_self" class="home_box">Sign In</a></div>
+            </div>
+
+
+            <div class="main_box">
+                <div class="image"></div>
+                <div class="form">
+                    <form onsubmit="return validateForm()"> 
+
+                        <label for="username">UserName:</label><br>
+                        <input id="username" type="text" placeholder="Username"><br>
+                        
+                        <label for="password">Password:</label><br>
+                        <input id="password" type="password" placeholder="Password"><br>
+                        
+                        <p id="error-msg"></p>
+                        
+                        <button type="submit">Sign In</button>
+
+                        <button type="button" onclick="document.location='signup.html'">Sign Up</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <script src="./login.js" charset="UTF-8"></script>
+    </body>
+</html>

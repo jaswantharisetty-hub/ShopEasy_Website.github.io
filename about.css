@@ -1,0 +1,198 @@
+body{
+    background-color: #38b6ff;
+}
+
+.container{
+    height:100vh
+}
+
+#menu{
+    height: 60px;
+    align-items:center;
+    display:flex;
+    gap:40px;
+    background-color: #5170ff;
+    position: fixed;
+    top:0;
+    left:0;
+    right:0;
+    z-index:2;
+}
+
+.blue{
+    color:blue;
+}
+
+.logo{
+    text-decoration: none;
+    font-size:2em;
+    margin-right: 90px;
+    font-weight:bold;
+    border:1px solid transparent;
+}
+
+#search_bar{
+    height:50px;
+    margin-right:70px;
+}
+
+#search_bar input{
+    height:40px;
+    width:350px;
+}
+
+#search_bar>button{
+    height:43px;
+    cursor:pointer;
+}
+
+.lag select{
+    margin-right: 40px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    height:43px;
+    cursor:pointer;
+    background-color: #f8f8f8;
+}
+
+.lag select:hover,#search_bar>button:hover,.logo:hover{
+    border-color:blue;
+}
+
+.home_box:hover{
+    color:white;
+    background-color: black;
+}
+
+.home_box{
+    border:1px solid transparent;
+    font-size:1em;
+    cursor:pointer;
+    text-decoration: none;
+    color:black;
+    padding:6px 10px;
+    border-radius:5px;
+}
+
+
+/*about*/
+.about{
+    padding: 80px 50px;
+}
+
+.about-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+    margin:50px;
+}
+
+.about-card{
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.about-card h1{
+    color: red;
+    font-size: 70px;
+    margin-bottom: 10px;
+}
+
+.about-card p{
+    font-size: 18px;
+    color: #555;
+    line-height: 1.6;
+}
+
+
+.stars{
+    margin: 15px 0;
+    color: black;
+    font-size: 18px;
+}
+
+
+.about-card h3{
+    margin-top: 10px;
+}
+
+/*contact us*/
+
+.contact-container{
+    margin-left:150px;
+}
+
+.contact{
+    padding: 80px 50px;
+}
+
+.contact h2{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contact-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-info{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.info-box{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.info-box p{
+    font-size: 40px;
+}
+
+/*contact form*/
+
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input{
+    margin:20px 0px;
+    width:410px;
+    height:60px;
+    border: none;
+    border-radius: 8px;
+    background: #eee;
+}
+
+.contact-form textarea{
+    margin:20px 0px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #eee;
+    height: 120px;
+    width :410px;
+}
+
+.contact-form button{
+    background: orange;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width:410px
+}
+
+.contact-form button:hover{
+    opacity: 0.9;
+}
+

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="device-width=width,inital-scale=1.0" />
+        <title>Cart</title>
+        <link rel="stylesheet" href="./cart.css" />
+    </head>
+    <body>
+        <div class="container">
+            <div id="menu">
+                <a href="./main.html" target="_self" class="logo">Shop<span class="blue">Easy</span></a>
+                <div id="search_bar">
+                    <input type="text" placeholder="search Products.." name="searchbar" />
+                    <button>🔍</button>
+                </div>
+                <div class="language">
+                    <form class="lag">
+                        <select name="lang" >
+                            <option value="">select a language</option>
+                            <option value="en">English</option>
+                            <option value="hindi">Hindi</option>
+                            <option value="telugu">Telugu</option>
+                        </select>
+                    </form>
+                </div>
+                <div><a href="./main.html" target="_self" class="home_box">Home</a></div>
+                <div><a href="./main.html#products_section" target="_self" class="home_box">Products</a></div>
+                <div><a href="./about.html" target="_self" class="home_box">About</a></div>
+                <div><a href="./cart.html" target="_self" class="home_box">🛒Cart</a></div>
+                <div><a href="./login.html" target="_self" class="home_box">Sign In</a></div>
+            </div>
+
+            <div class="table-grid">
+                <div class="head"><p>products</p></div>
+                <div class="head"><p>Quantity</p></div>
+                <div class="head h2"><p>Subtotal</p></div>
+            </div>
+            <div id="cart-items"></div>
+
+            <div class="total-box">
+                <p>Subtotal: <span id="subtotal">₹ 0</span></p>
+                <p>Tax: <span id="tax">₹ 0</span></p>
+                <h3>Total: <span id="total">₹ 0</span></h3>
+            </div>
+
+            <div class="checkout">
+                <button onclick="proceedPayment()">Proceed to Payment</button>
+            </div>
+
+        </div>
+        <script src="./cart.js" charset="UTF-8"></script>
+    </body>
+</html>

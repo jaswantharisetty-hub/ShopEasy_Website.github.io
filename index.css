@@ -1,0 +1,150 @@
+body{
+    background-color: #38b6ff;
+}
+#ear{
+    position:fixed;
+    top:110px;
+    left:300px;
+    transform: rotate(43deg);
+    border-radius:16px;
+}
+
+#shoe{
+    height:160px;
+    position:fixed;
+    top:110px;
+    right:320px;
+    border-radius: 16px;
+    transform: rotate(-30deg);
+}
+
+#bag{
+    height:160px;
+    position: fixed;
+    bottom:220px;
+    left:43%;
+    border-radius:16px;
+    transform: rotate(20deg);
+    z-index:-1;
+}
+
+h1{
+    position: fixed;
+    font-size: 5rem;
+    top:210px;
+    left:350px;
+}
+
+.blue{
+    height:500px;
+    width:500px;
+    background-color: #004aad;
+    position: fixed;
+    bottom:-150px;
+    left:-90px;
+    transform: rotate(-10deg);
+    border-radius: 16px;
+}
+
+.blue2{
+    height:460px;
+    width:500px;
+    background-color: #004aad;
+    position:fixed;
+    right:-150px;
+    top:110px;
+    z-index:-1;
+    transform:rotate(25deg);
+    border-radius:16px;
+}
+
+button{
+    position:fixed;
+    bottom:130px;
+    left:45%;
+    height:50px;
+    width:120px;
+    border-radius:17px;
+    font-size: medium;
+    background-color: lightblue;
+}
+
+button:hover{
+    border: 2px solid blue;
+    transform: translatey(-2px);
+}
+
+/* ===== FLEX WRAPPER (NO CHANGE TO HTML NEEDED) ===== */
+body > div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* ===== GRID LAYER FOR BETTER CONTROL ===== */
+@media (min-width: 769px){
+    body > div{
+        display: grid;
+        place-items: center;
+    }
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px){
+
+    body > div{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #ear{
+        position: static;
+        width: 120px;
+        transform: rotate(20deg);
+        margin: 10px;
+    }
+
+    #shoe{
+        position: static;
+        width: 120px;
+        transform: rotate(-15deg);
+        margin: 10px;
+    }
+
+    #bag{
+        position: static;
+        width: 140px;
+        transform: rotate(10deg);
+        margin: 10px;
+    }
+
+    h1{
+        position: static;
+        font-size: 2rem;
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    .blue, .blue2{
+        display: none; /* hide shapes in mobile */
+    }
+
+    button{
+        position: static;
+        width: 140px;
+        height: 45px;
+        margin-top: 20px;
+    }
+}
+
+/* ===== TABLET ===== */
+@media (max-width: 1024px){
+
+    h1{
+        font-size: 3rem;
+        text-align: center;
+    }
+}

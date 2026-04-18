@@ -1,0 +1,395 @@
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #38b6ff;
+}
+
+.container{
+    height:100vh
+}
+
+#menu{
+    height: 60px;
+    align-items:center;
+    display:flex;
+    gap:40px;
+    background-color: #5170ff;
+    position: fixed;
+    top:0;
+    left:0;
+    right:0;
+    z-index:2;
+}
+
+.blue{
+    color:blue;
+}
+
+.logo{
+    text-decoration: none;
+    font-size:2em;
+    margin-right: 90px;
+    font-weight:bold;
+    border:1px solid transparent;
+}
+
+#search_bar{
+    height:50px;
+    margin-right:70px;
+}
+
+#search_bar input{
+    height:40px;
+    width:350px;
+}
+
+#search_bar>button{
+    height:43px;
+    cursor:pointer;
+}
+
+.lag select{
+    margin-right: 40px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    height:43px;
+    cursor:pointer;
+    background-color: #f8f8f8;
+}
+
+.lag select:hover,#search_bar>button:hover,.logo:hover{
+    border-color:blue;
+}
+
+.home_box:hover{
+    color:white;
+    background-color: black;
+}
+
+.home_box{
+    border:1px solid transparent;
+    font-size:1em;
+    cursor:pointer;
+    text-decoration: none;
+    color:black;
+    padding:6px 10px;
+    border-radius:5px;
+}
+
+/*hero section*/
+
+#image{
+    margin-top:60px;
+    position:static;
+    height:400px;
+    background-image: url("https://www.mivi.in/cdn/shop/files/Soundbars_Desktop.webp?v=1750408306&width=&format=webp&quality=80");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.inside{
+    position: relative;
+    top:90px;
+    left: 110px;
+    height: 300px;
+    width:300px;
+    text-align:center;
+    font-width: 1em;
+    font-size: 1.5em;
+    color:white;
+}
+
+.inside button{
+    height:50px;
+    width:100px;
+    border-radius:6px;
+    background-color: orange;
+    border:1px solid transparent;
+    cursor:pointer;
+}
+
+.inside button:hover{
+    border-color:orangered;
+    background-color: darkorange;
+    transform: translatey(-2px);
+}
+
+/*title line*/
+
+.title_line{
+    position: relative;
+    top:30px;
+    display:flex;
+    align-items:center;
+    gap:20px;
+    margin-top:20px;
+    margin-bottom: 20px;
+}
+
+.title_line hr{
+    flex:1;
+}
+
+.title_line h2{
+    margin:0;
+}
+
+/*cateogary*/
+
+.division{
+    position: relative;
+    top:35px;
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows:1fr 1fr 1fr;
+    gap:30px;
+}
+
+.card{
+    border-radius:16px;
+    text-align: center;
+    background-color: #F1F3F5;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card img{
+    width:350px;
+    height:250px;
+    border-radius:16px;
+    float:left;
+}
+
+.card p{
+    font-size: 20px;
+    margin-bottom: 40px;
+    margin-top: 30px;
+    font-style:oblique;
+}
+
+.card button{
+    height:35px;
+    width:80px;
+    border-radius: 10px;
+    cursor:pointer;
+}
+
+.card button:hover{
+    border:2px solid blue;
+    transform: translatey(-4px);
+}
+
+/*products*/
+
+.divisionf{
+    position: relative;
+    top:35px;
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows:repeat(4,1fr);
+    gap:20px;
+}
+
+.cardf{
+    border-radius:16px;
+    text-align: center;
+    background-color: #F1F3F5;
+}
+
+.cardf:hover{
+    transform:translateY(-6px);
+}
+
+.cardf img{
+    width:350px;
+    height:250px;
+    border-radius:16px;
+}
+
+.cardf p{
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.cardf button{
+    height:35px;
+    width:200px;
+    margin-bottom: 8px;
+    background-color: #ffd814;
+    border-radius: 15px;
+    cursor:pointer;
+}
+
+.cardf button:hover{
+    transform: translatey(-1.5px);
+}
+
+/*footer*/
+
+.footer{
+    background: #1e2a38;
+    color: white;
+    padding: 40px 60px 20px;
+    margin-top:80px;
+}
+
+.footer-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.footer-box h3{
+    margin-bottom: 10px;
+}
+
+.footer-box hr{
+    border: 0.5px solid gray;
+    margin-bottom: 10px;
+}
+
+.footer-box p{
+    margin: 5px 0;
+    color: #ccc;
+    cursor: pointer;
+}
+
+.footer-box p:hover{
+    color:white;
+}
+
+.social span{
+    font-size: 30px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.footer-bottom{
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid gray;
+    padding-top: 15px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* ========== MOBILE (max 768px) ========== */
+@media (max-width: 768px){
+
+    /* menu */
+    #menu{
+        flex-wrap: wrap;
+        height: auto;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .logo{
+        margin-right: 0;
+        font-size: 1.5em;
+    }
+
+    #search_bar input{
+        width: 180px;
+    }
+
+    /* hero */
+    #image{
+        height: 250px;
+    }
+
+    .inside{
+        top: 40px;
+        left: 20px;
+        width: 200px;
+        font-size: 1em;
+    }
+
+    /* categories */
+    .division{
+        grid-template-columns: 1fr;   /* 1 column */
+    }
+
+    .card img{
+        width: 100%;
+        height: auto;
+        float: none;
+    }
+
+    /* products */
+    .divisionf{
+        grid-template-columns: repeat(1,1fr); /* 2 per row */
+    }
+
+    .cardf img{
+        width: 100%;
+        height: auto;
+    }
+
+    /* footer */
+    .footer-container{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+@media (max-width: 1024px){
+
+    .division{
+        grid-template-columns: repeat(1,1fr);
+    }
+
+    .divisionf{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px){
+
+    /* menu flex wrap */
+    #menu{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    /* hero center */
+    .inside{
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+    }
+
+    /* card becomes vertical */
+    .card{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* grid auto already handles columns */
+
+    /* footer flex */
+    .footer-container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* ===== TABLET ===== */
+@media (max-width: 1024px){
+
+    .division{
+        grid-template-columns: repeat(1,1fr);
+    }
+
+    .divisionf{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
